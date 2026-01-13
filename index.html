@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/img/favicon.png">
+    <title>Greeshma - Portfolio</title>
+    <script src="https://kit.fontawesome.com/a9cdbedf57.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" id="themeStylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <a href="./index.html"><span class="logo">WEB-DEVELOPER</span></a>
+        </div>
+        <div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div>
+                <h4 title="Hello, How are you?">Hi, There!</h4>
+                <h2 class="hero-section__title">I'm <span>Greeshma</span></h2>
+                <p class="hero-section__desc">I am a Computer Science student skilled in Java, Python, and Web Development. Passionate about solving real-world challenges through technology.</p>
+                <ul class="social-icons">
+                    <li><a href="https://www.linkedin.com/in/kamalapuram-greeshma" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                    <li><a href="https://github.com/GREESHMA-42325" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+                </ul>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Hire me</button>
+                    <button class="btn btn-dark-outlined">
+                        <a href="./assets/my resume/resume.pdf" download>Download CV</a>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="assets/img/greeshma1.jpg" alt="Greeshma-portfolio" width="350">
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-img">
+                <img src="assets/img/greeshma2.jpg" alt="Greeshma-portfolio">
+            </div>
+            <div class="about-content">
+                <h4>About Me</h4>
+                <h2>I am a Software Developer & <br> <span>Tech Enthusiast</span></h2>
+                <p>Hi, I'm Greeshma, a third-year Computer Science student passionate about programming and web development. I have experience working with Java, Python, SQL, and web technologies. My goal is to leverage my skills to create innovative solutions.</p>
+                <button class="btn btn-primary">
+                    <a href="https://github.com/GREESHMA-42325" target="_blank">Know More <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+                </button>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <h2>My <span>Projects</span></h2>
+            <div class="projects-cards">
+                <div class="projects-card-box">
+                    <div class="projects-card-box__icons"><i class="fa-solid fa-map"></i></div>
+                    <div class="projects-card-box__desc">
+                        <h4>Secure Code Analyzer</h4>
+                        <p>Developed a script to analyze PHP, JavaScript, Python and Java source code for insecure coding
+practices such as weak cryptographic algorithms, un sanitized inputs, unsafe function usage and
+poor error handling in order to promote early vulnerability detection and secure software
+development.
+</p>
+                        
+                    </div>
+                </div>
+                <div class="projects-card-box">
+                    <div class="projects-card-box__icons"><i class="fa-solid fa-store"></i></div>
+                    <div class="projects-card-box__desc">
+                        <h4>Cosmetic E-Commerce Webpage</h4>
+                        <p>Developed a full-stack e-commerce webpage using HTML, CSS, PHP, and MySQL.</p>
+                        <p>A responsive and user-friendly platform for online shopping.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <h2>Contact <span>ME!</span></h2>
+            <form action="">
+                <div><input type="text" name="name" placeholder="Full Name" required></div>
+                <div><input type="email" name="email" placeholder="Email" required></div>
+                <div><textarea name="message" placeholder="Type Message" rows="5"></textarea></div>
+                <div><button class="btn btn-primary">SEND MESSAGE</button></div>
+            </form>
+            <div class="contact__github">
+                <button class="btn">
+                    <a href="https://github.com/GREESHMA-42325" target="_blank">
+                        <i class="fa-brands fa-github"></i> Github
+                    </a>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2025 - <a href="https://github.com/GREESHMA-42325" target="_blank">Greeshma</a> - All Rights Reserved.</p>
+        <div class="footer-buttons">
+            <button data-theme="./assets/css/style.css" class="footer__theme1 active-theme">Theme 1</button>
+            <button data-theme="./assets/css/style-two.css" class="footer__theme2">Theme 2</button>
+            <button data-theme="./assets/css/style-three.css" class="footer__theme3">Theme 3</button>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
